@@ -32,3 +32,8 @@ La paleta de colores seleccionada consta de cinco tonalidades cuidadosamente ele
 La elección de fuentes es fundamental para garantizar una experiencia de lectura coherente y agradable. Para los textos generales se utilizará la fuente **_Lato_**, conocida por su legibilidad y modernidad. Para los encabezados, se ha optado por la fuente **_Playfair Display_**, que aporta un toque más elegante y distintivo.
 
 > ![image](https://github.com/cl6mh7/VOTA_Projecte/assets/119882400/25938f59-6e1d-46e3-92a8-df2bc128fd64)
+
+
+***
+# Diagrama de flujo de la página
+> ![image](https://github.com/cl6mh7/VOTA_Projecte/assets/119882400/7d24241f-7ecd-4931-91ac-9277c672beb0)
