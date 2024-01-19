@@ -1,4 +1,4 @@
-# Diseño de Paleta de Colores y Tipografía para la Página Web
+# Diseño de Paleta de Colores y Tipografía para la Página
 En el desarrollo de la identidad visual de nuestra página web, es esencial definir una paleta de colores y elegir fuentes adecuadas que reflejen la personalidad y estilo que deseamos transmitir. A continuación, se detalla la elección de colores y fuentes para el look&feel de nuestro sitio.
 
 ***
