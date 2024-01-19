@@ -3,7 +3,7 @@ En el desarrollo de la identidad visual de nuestra página web, es esencial defi
 
 ***
 
-### Paleta de Colores
+## Paleta de Colores
 La paleta de colores seleccionada consta de cinco tonalidades cuidadosamente elegidas para transmitir la atmósfera deseada. Los colores elegidos son:
 
 * **#2B2D42** (Azul Oscuro): Este color se utilizará como fondo principal, proporcionando una base sólida y elegante.
@@ -28,7 +28,7 @@ La paleta de colores seleccionada consta de cinco tonalidades cuidadosamente ele
 
 ***
 
-### Tipografía
+## Tipografía
 La elección de fuentes es fundamental para garantizar una experiencia de lectura coherente y agradable. Para los textos generales se utilizará la fuente **_Lato_**, conocida por su legibilidad y modernidad. Para los encabezados, se ha optado por la fuente **_Playfair Display_**, que aporta un toque más elegante y distintivo.
 
 > ![image](https://github.com/cl6mh7/VOTA_Projecte/assets/119882400/25938f59-6e1d-46e3-92a8-df2bc128fd64)
