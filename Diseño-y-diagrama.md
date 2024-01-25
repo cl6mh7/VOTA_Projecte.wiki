@@ -37,3 +37,6 @@ La elección de fuentes es fundamental para garantizar una experiencia de lectur
 ***
 # Diagrama de flujo de la página
 > ![image](https://github.com/cl6mh7/VOTA_Projecte/assets/119882400/7d24241f-7ecd-4931-91ac-9277c672beb0)
+
+***
+# Diagrama Relacional
