@@ -40,3 +40,6 @@ La elección de fuentes es fundamental para garantizar una experiencia de lectur
 
 ***
 # Diagrama Relacional
+>![DiagramaE-R](https://github.com/cl6mh7/VOTA_Projecte/assets/95907269/831a3ecd-66fa-4d48-9524-06d25c4b5f8f)
+
+>![DiagramaEntidad](https://github.com/cl6mh7/VOTA_Projecte/assets/95907269/c1780cd3-e7e0-49a1-b424-2a347da74e62)
